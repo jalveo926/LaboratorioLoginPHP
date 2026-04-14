@@ -220,6 +220,6 @@ Este laboratorio ha sido desarrollado por el estudiante de la Universidad Tecnol
 **Nombre:** Jesús Alveo
 **Correo:** jesusalveo445@gmail.com
 **Curso:** Desarrollo de Software VII
-**Instructor:** Irina Fong
+**Instructor:** Ing. Irina Fong
 
 ---
